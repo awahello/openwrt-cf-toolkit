@@ -563,6 +563,8 @@ top -bn1 | head -12
 
 ## 许可
 
-脚本部分 MIT。`luci-plugin/` 下的补丁针对 [stevenjoezhang/luci-app-cloudflarespeedtest](https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest)（AGPL-3.0），未修改上游代码，仅新增文件与运行时补丁。
+本项目脚本采用 [PolyForm Noncommercial License 1.0.0](./LICENSE)（非商业许可，**禁止商用**）。
+
+`luci-plugin/` 下的补丁针对 [stevenjoezhang/luci-app-cloudflarespeedtest](https://github.com/stevenjoezhang/luci-app-cloudflarespeedtest)（AGPL-3.0），未修改上游代码，仅新增文件与运行时补丁。
 
 `cfst` 二进制来自 [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest)，运行时下载，不随本仓库分发。
